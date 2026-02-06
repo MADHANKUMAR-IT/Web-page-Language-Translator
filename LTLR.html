@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color:rgb(211, 211, 224);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            margin: 0;
+        }
+
+        .div{
+            background-color:rgb(185, 184, 184);
+            padding: 30px 25px;
+            border-radius: 10px;
+            text-align: left;
+            width: 340px;
+            box-shadow: 0 5px 15px;
+        }
+
+        .div h1{
+            text-align: center;
+            margin-bottom: 25px;
+            font-weight: 600px;
+        }
+
+        label{
+            display: block;
+            margin-bottom: 4px;
+            font-size: 16px;
+            color: black solid;
+        }
+
+
+        input[type="text"],
+        input[type="number"],
+        input[type="email"]{
+
+            width:100%;
+            padding: 9px 11px;
+            font-size: 15px;
+            border: 2px solid black;
+            border-radius: 7px;
+            transition: border-color 0.3s ease;
+            outline:none;
+            margin-bottom:10px;
+        }
+
+        button{
+            width:100%;
+            padding: 3px;
+            margin-top: 10px;
+            background-color: aqua;
+            border: 2px solid black;
+            border-radius: 7px;
+
+        }
+
+        #translator{
+            background-color:rgb(185, 184, 184);
+            
+            padding: 20px 15px;
+            border-radius: 10px;
+            text-align: center;
+            width: 300px;
+            box-shadow: 0 5px 15px;
+            margin-left: 30px;
+        }
+
+
+
+    
+
+    </style>
+</head>
+<body>
+    
+    <div>
+        <form class="div">
+            <h1>Login Form</h1>
+            <label for="">Name:</label>
+            <input type="text" placeholder="Enter Your Name">
+            <label for="">Number:</label>
+            <input type="number" placeholder="Enter Your Number">
+            <label for="">Email</label>
+            <input type="email" placeholder="Enter Your Mail">
+
+            <button><b>SUBMIT</b></button>
+
+             
+        </form>
+    </div>
+        
+    
+    <div id="translator">
+        
+    </div>
+   
+         <script src="https:translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+            </script>
+        <script>
+           function googleTranslateElementInit() {
+              new google.translate.TranslateElement({pagelanguage:'en'}, 'translator');
+
+           }
+        </script>
+    
+
+</body>
+</html>
